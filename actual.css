@@ -1,0 +1,158 @@
+/* Estilos para los botones del menú móvil */
+@media (max-width: 1024px) {
+  
+  /* Botón "Zonas de cobertura" */
+  .btns-header-zones.btns-mobile-zones {
+    background-color: rgba(255, 255, 255, 0.20);
+    border: 1px solid white;
+    border-radius: 8px;
+    color: white;
+    width: 100%;
+    padding: 15px 20px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .btns-header-zones.btns-mobile-zones:hover {
+    background-color: #2D3748;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+
+  .btns-header-zones.btns-mobile-zones span {
+    color: white;
+    font-weight: 500;
+  }
+
+  /* Botón "Buscar envío" */
+  .btns-mobile-search {
+    background-color: #E96D2D !important;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    width: 100%;
+    padding: 15px 20px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .btns-mobile-search:hover {
+    background-color: #3A4157;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+
+  .btns-mobile-search span {
+    color: white;
+    font-weight: 500;
+  }
+
+  /* Botón "Iniciar sesión" */
+  .btns-mobile-login {
+    background-color: #FFF;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    width: 100%;
+    padding: 15px 20px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* Espacio entre ícono y texto */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #0D2E5A;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .btns-mobile-login:hover {
+    background-color: #3A4157;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+
+  .btns-mobile-login span {
+    color: #0D2E5A;
+    font-weight: 500;
+  }
+
+  /* Estilos para el ícono SVG en el botón de login */
+  .btns-mobile-login svg {
+    width: 17px;
+    height: 16px;
+    flex-shrink: 0; /* Evita que el ícono se comprima */
+  }
+
+  /* Cambiar el color del ícono a azul */
+  .btns-mobile-login svg path {
+    stroke: #0D2E5A;
+  }
+
+  /* Botón "Iniciar sesión" con clase específica */
+  .btns-header-login.btns-mobile-login {
+    background-color: #FFF;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    width: 100%;
+    padding: 15px 20px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* Espacio entre ícono y texto */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #0D2E5A;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .btns-header-login.btns-mobile-login:hover {
+    background-color: #3A4157;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+
+  .btns-header-login.btns-mobile-login span {
+    color: #0D2E5A;
+    font-weight: 500;
+  }
+
+  /* Estilos para el ícono SVG en el botón con clase específica */
+  .btns-header-login.btns-mobile-login svg {
+    width: 17px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  .btns-header-login.btns-mobile-login svg path {
+    stroke: #0D2E5A;
+  }
+}

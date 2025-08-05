@@ -1,0 +1,151 @@
+/*oculta recaptcha visual*/
+.grecaptcha-badge{
+    display:none!important;
+    }
+    
+    /*btn empezar gratis mobile*/
+    li#menu-item-168 {
+      display: none;
+    }
+    #menu-item-168 > a {
+      display: flex;
+      justify-content: center;
+    }
+    
+    @media (max-width: 1024px) {
+      ul#menu-navbar-principal {
+      padding: 0px 20px;
+    }
+    
+      li#menu-item-168 {
+      border-top: 1px solid #ebe9f1;
+      margin-top: 10px;
+      display: block;
+    }
+    .btns-mobile-search {
+      margin-top: 10px;
+      background-color: #4C5371;
+      border: none;
+      width: 55%;
+      padding: 10px 20px;
+      justify-content: center;
+      z-index: 9999;
+      border-radius: 5px;
+      display: inline-flex;
+      align-items: center;
+      transition: transform ease 0.5s;
+    }
+    
+    .btns-mobile-search span {
+      color: #FFF;
+      font-family: Inter, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: normal;
+      transform: none;
+      border: none;
+    }
+        
+        .btns-mobile-login {
+      margin-top: 10px;
+      background-color: #4C5371;
+      border: none;
+      width: 55%;
+      padding: 10px 20px;
+      justify-content: center;
+      z-index: 9999;
+      border-radius: 5px;
+      display: inline-flex;
+      align-items: center;
+      transition: transform ease 0.5s;
+    }
+    
+    .btns-mobile-login span {
+      color: #FFF;
+      font-family: Inter, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: normal;
+      transform: none;
+      border: none;
+    }
+    }
+    
+    /*btn login mobile*/
+    li#menu-item-167 {
+      display: none;
+    }
+    #menu-item-167 > a {
+      display: flex;
+      justify-content: center;
+    }
+    .btns-mobile-start{
+        display:none;
+    }
+    @media (max-width: 1024px) {
+        
+      li#menu-item-167 {
+      border-top: 1px solid #ebe9f1;
+      margin-top: 10px;
+                    padding-top: 10px;
+      display: block;
+    }
+    
+    .btns-mobile-zones{
+        border-radius: 10px;
+        border: 1px solid #4C5371;
+      width: 55%;
+      padding: 10px 20px;
+      justify-content: center;
+      z-index: 9999;
+      border-radius: 5px;
+      display: inline-flex;
+      align-items: center;
+      transition: transform ease 0.5s;
+        }
+    .btns-mobile-start{
+        display: inline-block;
+    }
+    
+    .btns-mobile-zones span {
+      color: #4C5371;
+      font-family: Inter, sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: normal;
+      transform: none;
+      border: none;
+    }
+    }
+    
+    .elementor-sticky--effects.is-scrolled {
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    
+    .elementor-sticky--effects {
+      box-shadow: none; 
+      transition: box-shadow 0.3s ease;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+    .elementskit-menu-close {
+        visibility: hidden; /* Oculta el ícono actual */
+        position: relative; /* Necesario para posicionar el nuevo contenido */
+    }
+    
+    .elementskit-menu-close::after {
+        content: "✖"; /* Nuevo ícono o símbolo */
+        visibility: visible; /* Asegúrate de que el nuevo contenido sea visible */
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 24px; /* Tamaño del nuevo ícono */
+        color: #000; /* Color del nuevo ícono */
+        font-family: "Arial", sans-serif; /* Cambia la fuente si es necesario */
+    }
+    
+    .elementor-element-3b8e90e {
+      background: radial-gradient(70.71% 70.71% at 50% 50%, #FFFFFF 1.77%, rgba(255, 255, 255, 0.00) 1.77%);
+    }
