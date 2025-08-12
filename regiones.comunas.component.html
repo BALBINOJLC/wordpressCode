@@ -86,12 +86,15 @@
         .dropdown {
             position: relative;
             margin-bottom: 30px;
+            width: 100%;
         }
 
         .dropdown-select {
-            width: 100%;
+            width: 100% !important;
+            max-width: 100% !important;
+            min-width: 100% !important;
             padding: 15px 20px;
-            border: 2px solid #e0e0e0;
+            border: 1px solid #e0e0e0;
             border-radius: 8px;
             font-size: 16px;
             background: white;
@@ -103,12 +106,251 @@
             background-repeat: no-repeat;
             background-size: 16px;
             padding-right: 40px;
+            box-sizing: border-box;
+            color: #666;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         }
 
         .dropdown-select:focus {
             outline: none;
-            border-color: #FF6B35;
-            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+            border-color: #d1d5db;
+            box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Estilos para el dropdown nativo */
+        .dropdown-select option {
+            padding: 12px 20px;
+            font-size: 16px;
+            background: white;
+            color: #333;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        /* Para navegadores que soportan estilos de dropdown */
+        .dropdown-select::-webkit-listbox {
+            width: 100%;
+            max-width: none;
+        }
+
+        /* Asegurar que el dropdown tenga el mismo ancho */
+        .dropdown-select:focus {
+            width: 100%;
+        }
+
+        /* Estilos específicos para Firefox */
+        @-moz-document url-prefix() {
+            .dropdown-select {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        /* Estilos específicos para Safari */
+        @supports (-webkit-appearance: none) {
+            .dropdown-select {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        /* Contenedor para forzar el ancho */
+        .dropdown-container {
+            width: 100%;
+            position: relative;
+            display: block;
+        }
+
+        /* Estilos para el dropdown abierto */
+        .dropdown-select:focus,
+        .dropdown-select:active {
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        /* Estilos específicos para el dropdown nativo */
+        .dropdown-select option {
+            padding: 12px 20px;
+            font-size: 16px;
+            background: white;
+            color: #333;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        /* Para navegadores webkit (Chrome, Safari, Edge) */
+        .dropdown-select::-webkit-listbox {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        /* Para Firefox */
+        @-moz-document url-prefix() {
+            .dropdown-select {
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+        }
+
+        /* Asegurar que el dropdown no se desborde */
+        .dropdown {
+            overflow: hidden;
+        }
+
+        /* Estilos específicos para móvil */
+        @media (max-width: 768px) {
+            .dropdown-select {
+                padding: 16px 20px;
+                font-size: 16px;
+                border: 1px solid #e0e0e0;
+                border-radius: 8px;
+                background-color: white;
+                color: #666;
+            }
+            
+            .dropdown-select:focus {
+                border-color: #d1d5db;
+                box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+            }
+            
+            .dropdown-select option {
+                padding: 16px 20px;
+                font-size: 16px;
+                background: white;
+                color: #333;
+            }
+        }
+
+        /* Estilos específicos para escritorio */
+        @media (min-width: 769px) {
+            .dropdown-select {
+                padding: 15px 20px;
+                font-size: 16px;
+                border: 1px solid #e0e0e0;
+                border-radius: 8px;
+                background-color: white;
+                color: #666;
+            }
+            
+            .dropdown-select:focus {
+                border-color: #d1d5db;
+                box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+            }
+            
+            .dropdown-select option {
+                padding: 12px 20px;
+                font-size: 16px;
+                background: white;
+                color: #333;
+            }
+        }
+
+        /* ===== DROPDOWN PERSONALIZADO ===== */
+        .custom-dropdown {
+            position: relative;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        .custom-dropdown-trigger {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background: white;
+            color: #666;
+            font-size: 16px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        .custom-dropdown-trigger:hover {
+            border-color: #d1d5db;
+        }
+
+        .custom-dropdown-trigger.active {
+            border-color: #d1d5db;
+            box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+        }
+
+        .custom-dropdown-arrow {
+            width: 16px;
+            height: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .custom-dropdown-trigger.active .custom-dropdown-arrow {
+            transform: rotate(180deg);
+        }
+
+        .custom-dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            max-height: 300px;
+            overflow-y: auto;
+            display: none;
+        }
+
+        .custom-dropdown-menu.active {
+            display: block;
+        }
+
+        .custom-dropdown-option {
+            padding: 12px 20px;
+            font-size: 16px;
+            color: #333;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            border-bottom: 1px solid #f5f5f5;
+        }
+
+        .custom-dropdown-option:last-child {
+            border-bottom: none;
+        }
+
+        .custom-dropdown-option:hover {
+            background-color: #f8f9fa;
+        }
+
+        .custom-dropdown-option.selected {
+            background-color: #e9ecef;
+            color: #333;
+        }
+
+        /* Scrollbar personalizado para el dropdown */
+        .custom-dropdown-menu::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .custom-dropdown-menu::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 3px;
+        }
+
+        .custom-dropdown-menu::-webkit-scrollbar-thumb {
+            background: #c1c1c1;
+            border-radius: 3px;
+        }
+
+        .custom-dropdown-menu::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+
+        /* Ocultar completamente el select nativo */
+        .dropdown-select {
+            display: none !important;
         }
 
         .location-icon {
@@ -277,11 +519,19 @@
             <div id="step1" class="step">
                 <div class="step-indicator">Selecciona una región para ver las comunas disponibles:</div>
                 
-                <div class="dropdown">
-                    <select class="dropdown-select" id="regionSelect">
-                        <option value="">Elige una región de Chile</option>
-                    </select>
+                <div class="custom-dropdown" id="customRegionDropdown">
+                    <div class="custom-dropdown-trigger" id="dropdownTrigger">
+                        <span id="dropdownText">Elige una región de Chile</span>
+                        <svg class="custom-dropdown-arrow" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 8l4 4 4-4" stroke="#666" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="custom-dropdown-menu" id="dropdownMenu">
+                        <!-- Las opciones se cargarán dinámicamente -->
+                    </div>
                 </div>
+                
+
 
                 <div class="location-icon">
                     <!-- Imagen de ubicación personalizada -->
@@ -798,7 +1048,8 @@
 
         // Inicializar el componente
         function initLocationSelector() {
-            loadDynamicData();
+            // Usar datos estáticos directamente para evitar problemas con WordPress
+            populateRegionSelect();
             setupEventListeners();
         }
 
@@ -842,25 +1093,79 @@
             populateRegionSelect();
         }
 
-        // Llenar el select de regiones
+        // Llenar el dropdown personalizado con las regiones
         function populateRegionSelect() {
-            const select = document.getElementById('regionSelect');
+            const dropdownMenu = document.getElementById('dropdownMenu');
+            
+            console.log('Poblando dropdown con', locationData.regions.length, 'regiones');
+            
+            // Limpiar el dropdown personalizado
+            dropdownMenu.innerHTML = '';
+            
+            // Poblar el dropdown personalizado
             locationData.regions.forEach(region => {
-                const option = document.createElement('option');
-                option.value = region.id;
+                const option = document.createElement('div');
+                option.className = 'custom-dropdown-option';
+                option.dataset.value = region.id;
                 option.textContent = region.name;
-                select.appendChild(option);
+                option.onclick = () => selectRegion(region);
+                dropdownMenu.appendChild(option);
+            });
+            
+            console.log('Dropdown poblado correctamente');
+        }
+
+        // Configurar event listeners para el dropdown personalizado
+        function setupEventListeners() {
+            const trigger = document.getElementById('dropdownTrigger');
+            const menu = document.getElementById('dropdownMenu');
+            
+            console.log('Configurando event listeners para dropdown personalizado');
+            
+            // Toggle del dropdown
+            trigger.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const isActive = menu.classList.contains('active');
+                
+                // Cerrar todos los dropdowns
+                document.querySelectorAll('.custom-dropdown-menu').forEach(m => {
+                    m.classList.remove('active');
+                });
+                document.querySelectorAll('.custom-dropdown-trigger').forEach(t => {
+                    t.classList.remove('active');
+                });
+                
+                // Toggle del dropdown actual
+                if (!isActive) {
+                    menu.classList.add('active');
+                    trigger.classList.add('active');
+                }
+            });
+            
+            // Cerrar dropdown al hacer clic fuera
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.custom-dropdown')) {
+                    menu.classList.remove('active');
+                    trigger.classList.remove('active');
+                }
             });
         }
 
-        // Configurar event listeners
-        function setupEventListeners() {
-            document.getElementById('regionSelect').addEventListener('change', function() {
-                if (this.value) {
-                    selectedRegion = parseInt(this.value);
-                    showRegionCities(selectedRegion);
-                }
-            });
+        // Seleccionar una región del dropdown personalizado
+        function selectRegion(region) {
+            selectedRegion = region.id;
+            
+            console.log('Región seleccionada:', selectedRegion);
+            
+            // Actualizar el texto del trigger
+            document.getElementById('dropdownText').textContent = region.name;
+            
+            // Cerrar el dropdown
+            document.getElementById('dropdownMenu').classList.remove('active');
+            document.getElementById('dropdownTrigger').classList.remove('active');
+            
+            // Mostrar las ciudades de la región
+            showRegionCities(region.id);
         }
 
         // Mostrar ciudades de una región
@@ -958,7 +1263,7 @@
             // Si vuelve al paso 1, resetear la selección
             if (step === 1) {
                 selectedRegion = null;
-                document.getElementById('regionSelect').value = '';
+                document.getElementById('dropdownText').textContent = 'Elige una región de Chile';
                 // Ocultar el grid de ciudades
                 document.getElementById('citiesGrid').style.display = 'none';
                 document.getElementById('coverageIndicator').style.display = 'none';
@@ -975,9 +1280,7 @@
             locationData.regions = newData.regions || locationData.regions;
             locationData.cities = newData.cities || locationData.cities;
             
-            // Actualizar el select
-            const select = document.getElementById('regionSelect');
-            select.innerHTML = '<option value="">Elige una región de Chile</option>';
+            // Actualizar el dropdown personalizado
             populateRegionSelect();
         }
 
